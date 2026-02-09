@@ -1,0 +1,3 @@
+You can modify the look and feel of your Help Center by changing colors and fonts. See [Branding your Help Center](https://support.zendesk.com/hc/en-us/articles/206177737) to learn how.
+
+You can also change the design of your Help Center. If you're comfortable working with page code, you can dig in to the site's HTML, CSS, and Javascript to customize your theme. To get started, see [Customizing the Help Center](https://support.zendesk.com/hc/en-us/articles/203664326).
