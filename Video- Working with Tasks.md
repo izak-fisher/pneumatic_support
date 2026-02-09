@@ -2,7 +2,7 @@ _Watching time: 3 minutes_
 
 Pneumatic is all about workflows but each workflow is a sequence of tasks that get assigned automatically to different members of your team as the workflow progresses. Watch this short video to learn about where you can find all your tasks, how to filter them, how to complete a task and what else you can do with a task other than completing it.
 
-\[![Video: Working with Tasks](images/9alph7mswn-thumb.jpg)\](videos/9alph7mswn.mp4)
+\[![Video: Working with Tasks](images/9alph7mswn-thumb.jpg)\](https://fast.wistia.net/embed/iframe/9alph7mswn)
 
 ## Watch more Pneumatic videos
 

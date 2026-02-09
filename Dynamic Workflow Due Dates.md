@@ -15,23 +15,23 @@ For example:
 
 The **due-in** fields allow you to specify in how many days, hours, and minutes a task is due:
 
-![](images/5249979-le6ddtgmp.png)
+![](images/5249979-v281i3vgs.png)
 
 ## The Actual Due Date is Determined at Workflow Runtime
 
 Note that what you enter here is not the particular static date you want the task completed by, but rather the dynamic time period. The resulting dynamic due date is dynamically assigned according to the completion of the previous workflow stage.
 
-![](images/5249979-0ktgkq0ep.gif)
+![](images/5249979-buhao1wzv.gif)
 
 ## Assignees Know How Much Time is Left until the Deadline
 
 When the dynamic due date is set for the workflow stage, an assignee of the resulting task is shown how much time is left until the assignment is due.
 
-![](images/5249979-rcw8q258b.png)
+![](images/5249979-sd468tvfl.png)
 
 The information is updated dynamically as the deadline looms.
 
-![](images/5249979-0m1qzbopd.png)
+![](images/5249979-vz3iholxr.png)
 
 ## Missed Deadlines Highlighted in Red
 
@@ -41,6 +41,6 @@ When the deadline is missed, it's highlighted in **red,** displaying how long th
 
 It should also be borne in mind that when a completed task is returned, the due-in period does not get reset, so there is no extension of deadlines for people who can't do their job correctly the first time around: deadlines are "set in stone." (unless you change them in the template, of course).
 
-![](images/5249979-1hws5uh0g.png)
+![](images/5249979-xz613ylp1.png)
 
 _Dynamic due dates_ help your team stay on track while improving your company's operations and adding an extra layer of control to your business processes.

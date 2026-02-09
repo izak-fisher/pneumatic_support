@@ -15,7 +15,7 @@ To snooze a workflow, follow these steps:
 4.  Choose the snooze duration (one day, one week, or one month).
     
 
-![](images/7958811-h8thw7egm.gif)
+![](images/7958811-ba0whrs7c.gif)
 
 ## Resuming a Workflow
 
@@ -32,7 +32,7 @@ When the snooze period ends, the workflow will resume automatically. It will ret
 5.  The workflow will be resumed, and its current task will appear in the My Task lists of its performers.
     
 
-![](images/7958811-x9mthel96.gif)
+![](images/7958811-tj4y5munw.gif)
 
 ## Summary
 

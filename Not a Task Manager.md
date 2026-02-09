@@ -1,6 +1,6 @@
 ## Early discovery of task management. The Origins of Kanban
 
-![Early discovery of task management. The Origins of Kanban.](images/5793040-suymet1cg.png)
+![Early discovery of task management. The Origins of Kanban.](images/5793040-cij6ogbmn.png)
 
 By definition, a startup is a company that’s still trying to figure out its business model. There is a vision, often a great idea, but only a very vague understanding of how to monetize it.
 
@@ -14,7 +14,7 @@ You just give your team a Kanban board and let them move tasks from to-do, to do
 
 ## Dealing with Complexity. Step One: Checklists
 
-![Dealing with Complexity. Step One: Checklists](images/5793040-bdx6xm7kx.png)
+![Dealing with Complexity. Step One: Checklists](images/5793040-9rham56g8.png)
 
 As a business matures, complexities inevitably set in. The sheer number of tasks also tends to grow exponentially.
 
@@ -37,7 +37,7 @@ The next three organizational challenges you need to tackle are:
 
 ## From Checklists to Workflows
 
-![From Checklists to Workflows](images/5793040-yxh0rgzsm.png)
+![From Checklists to Workflows](images/5793040-wjzw4x5ej.png)
 
 Simple checklists start failing at this point. They naturally evolve into business processes, standard operating procedures, or workflows.
 
@@ -49,13 +49,13 @@ A mature business is like a well-designed and well-oiled machine that can run it
 
 ## Pneumatic’s Mission
 
-![It enables you to organically evolve your Kanban board into a transparent and predictable business process.](images/5793040-osknx4juk.png)
+![It enables you to organically evolve your Kanban board into a transparent and predictable business process.](images/5793040-tmy42phrq.png)
 
 Building solid business processes requires lots of time and effort. Pneumatic’s mission is to help your business mature painlessly. **It enables you to organically evolve your Kanban board into a transparent and predictable business process.**
 
 ## Experiment and Evolve
 
-![Pneumatic emphasizes ease of use and encourages continuous improvement.](images/5793040-90vrw9rp0.png)
+![Pneumatic emphasizes ease of use and encourages continuous improvement.](images/5793040-0v1ft8k49.png)
 
 Pneumatic emphasizes ease of use and encourages continuous improvement. You can start by creating a simple one-off task workflow and then organically add steps to it as needed.
 
@@ -67,7 +67,7 @@ No need for regular all-hands on deck update meetings. No need for any downtime 
 
 ## Tasks in the Streets, Workflows in the Sheets
 
-![Tasks in the Streets, Workflows in the Sheets](images/5793040-b8pex44pi.png)
+![Tasks in the Streets, Workflows in the Sheets](images/5793040-nf8k9va5j.png)
 
 In the olden days, assembly lines were the luxury only big industrial companies had access to.
 
@@ -91,7 +91,7 @@ Covid ended all that - we’re all now mainly working remotely. That means we ne
 
 Pneumatic does just that: you build your processes, you run them, you then see how your team is performing and adjust your operations accordingly.
 
-![you build your processes, you run them, you then see how your team is performing and adjust your operations accordingly](images/5793040-rt2i1sj9c.png)
+![you build your processes, you run them, you then see how your team is performing and adjust your operations accordingly](images/5793040-1zi4nl9sd.png)
 
 It presents tasks to your team in the form of a familiar backlog. Users see a list of tasks assigned according to their roles. When they complete a task, it disappears from their backlog.
 

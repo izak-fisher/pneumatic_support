@@ -4,21 +4,21 @@ The Workflows Dashboard shows you information and metrics only for the workflow 
 
 When getting started, it's only natural for all team members to have access to all workflow templates. And that's the default behavior Pneumatic supports out of the box in our Free Plan: whenever you create a new workflow template, all your team members automatically get added to the list of owners.
 
-![](images/5679537-b0shwwt08.png)
+![](images/5679537-20pypfogf.png)
 
 ## 🔒 Granular Template Access Control
 
 The approach where the entire team has access to all [workflow templates](https://support.pneumatic.app/enHow to Create Your First Workflow Template-how-to-create-your-first-workflow-template?utm_campaign=Template+Ownership&utm_content=%F0%9F%93%96+Template+Ownership&utm_medium=email_action&utm_source=customer.io) may not always work. When your business complexity increases, yet you keep automatically getting added to the list of owners of every new template, your resulting dashboard and list of workflows can soon become a bit of a mess.
 
-![](images/5679537-opng2snz7.png)
+![](images/5679537-2hcob3nuh.png)
 
 Thus, Premium Plan users get the option of editing the list of owners for their workflow templates.
 
-![](images/5679537-cj1r9sslv.gif)
+![](images/5679537-hloztk103.gif)
 
 Furthermore, in this set-up, when you [create a new template](https://support.pneumatic.app/enHow to Create Your First Workflow Template-how-to-create-your-first-workflow-template?utm_campaign=Template+Ownership&utm_content=%F0%9F%93%96+Template+Ownership&utm_medium=email_action&utm_source=customer.io) you become its sole owner by default.
 
-![](images/5679537-1p9xaj5kb.png)
+![](images/5679537-0scuz3wsl.png)
 
 If you want other members of your team to be able to edit the template, [launch workflows](https://support.pneumatic.app/enHow to Run Workflows-how-to-run-workflows?utm_campaign=Template+Ownership&utm_content=%F0%9F%93%96+Template+Ownership&utm_medium=email_action&utm_source=customer.io) from it and track their progress, you have to deliberately add them to the list of template owners.
 
@@ -32,4 +32,4 @@ You want other members of your team to be able to [run workflows](https://suppor
 
 Just add them to the list of owners for that template!
 
-![](images/5679537-36v1r0sh8.png)
+![](images/5679537-fyufoax5h.png)

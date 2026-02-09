@@ -8,7 +8,7 @@ If you run a small business or startup, chances are you have a small, tightly-kn
 
 It's a highly informal environment in which the company is pretty much running itself.
 
-![](images/5249968-ip4mvy1gg.png)
+![](images/5249968-ydu3hyo35.png)
 
 What happens when you start growing and not just in terms of the amount of business you get but in terms of the number of new people you need to hire to handle all this new business?
 
@@ -24,7 +24,7 @@ Organizational complexity is an issue that every growing business is bound to en
 
 What you want to do at this point is to start formalizing your informal business processes, and Pneumatic lets you do just that and more.
 
-![](images/5249968-b9jv3vpzv.png)
+![](images/5249968-69om624vi.png)
 
 Not only can you describe your business processes formally with Pneumatic templates, but you can also then run workflows from those templates so that every member of your team will know what they're supposed to be doing at any given moment.
 
@@ -40,7 +40,7 @@ We focus on companies that have just gone past the two-pizza team size and that 
 
 In Pneumatic, you describe your business processes with workflow templates. You then run workflows from your workflow templates, and the members of your team that [tasks](https://support.pneumatic.app/enMy Tasks-my-tasks) were assigned to in the workflows immediately get notified of what they're supposed to do.
 
-![](images/5249968-cwefjfra7.gif)
+![](images/5249968-a0fgkoakn.gif)
 
 As they complete their tasks, the workflows move forward, and new tasks get assigned to other or the same team members.
 

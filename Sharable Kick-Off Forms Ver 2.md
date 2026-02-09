@@ -39,18 +39,18 @@ or keep reading:
 
 All kick-off forms have a Share link on them:
 
-![](images/5487074-8nn6gch5t.png)
+![](images/5487074-d0sm8ugt6.png)
 
 To share a kick-off form you click on Share:
 
-![](images/5487074-ru8p2yqii.png)
+![](images/5487074-p729pltxi.png)
 
 Pneumatic will automatically generate a sharable link, all you need to do now is copy the link by clicking on Copy Link and enable access to the kick-off form.
 
 Another option that you have in this dialog is to enable a custom success URL.  
 When you click on Enable Custom Success URL, a new field appears on the form where you can enter any URL you want:
 
-![](images/5487074-96o7hxd12.png)
+![](images/5487074-0810x69ry.png)
 
 The URL you type in this field does have to start with http:// or https://, which the system will warn you about.  
 ​
@@ -61,11 +61,11 @@ The goal of the custom success URL is to allow you to fine-tune your interaction
 
 Clicking on the link to a shared kickoff form opens the kick-off form for a new workflow:
 
-![](images/5487074-llfitdmkt.png)
+![](images/5487074-5ef9ierl5.png)
 
 Once the user fills out all the required fields and clicks Submit, the user will either be taken to Pneumatic's default successful form submission page:
 
-![](images/5487074-8xp1eu7e9.png)
+![](images/5487074-w6f2n961m.png)
 
 or they'll be taken to the custom success URL you've entered when you shared the form.
 

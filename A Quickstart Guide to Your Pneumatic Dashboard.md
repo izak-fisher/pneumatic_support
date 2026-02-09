@@ -11,7 +11,7 @@ There are two ways you can create a _Template_ in Pneumatic:
 *   Or you can create a new template from scratch
     
 
-![](images/5250000-80uuk6jpe.gif)
+![](images/5250000-f715gpyir.gif)
 
 ## One Task after Another
 
@@ -23,13 +23,13 @@ Different tasks can be assigned to different teams or individuals. A task can be
 
 You may allow a task to be completed at any stage of the process:
 
-![](images/5250000-fkup5qtb1.png)
+![](images/5250000-jss9b2yrt.png)
 
 ## Optional Delays between Tasks
 
 Each new task in the sequence starts after the previous one is completed or after an adjustable Delay.
 
-![](images/5250000-pg5zkas8h.png)
+![](images/5250000-epsepptsu.png)
 
 ## Start Multiple Workflows Based on Your New Template
 
@@ -42,7 +42,7 @@ There are 3 ways you can start new workflows based on your new Workflow Template
 3.  You can launch a new workflow via our API or Zapier integration
     
 
-![](images/5250000-xd9gyoykw.png)
+![](images/5250000-r3192c32c.png)
 
 ## Check the status of your running workflows
 

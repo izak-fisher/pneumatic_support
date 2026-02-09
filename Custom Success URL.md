@@ -2,7 +2,7 @@ Pneumatic's shareable kick-off forms allow you to make use of custom success URL
 
 When you share a kick-off form, you can enable a custom success URL and then enter whatever URL you like as long as it starts with http:// or https://.
 
-![](images/5487116-dk7ts0dlo.gif)
+![](images/5487116-alwikcl9m.gif)
 
 Pneumatic will remind you about this as you start filling out the custom success URL field.
 

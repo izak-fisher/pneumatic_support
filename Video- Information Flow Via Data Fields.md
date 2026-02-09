@@ -2,7 +2,7 @@ _Watching time: 3 minutes_
 
 Watch our 3-minute video about how to take advantage of data fields in Pneumatic to pass information from one stage of your workflow to the next.
 
-\[![Video: Information Flow via Data Fields](images/9ivuc1sw0f-thumb.jpg)\](videos/9ivuc1sw0f.mp4)
+\[![Video: Information Flow via Data Fields](images/9ivuc1sw0f-thumb.jpg)\](https://fast.wistia.net/embed/iframe/9ivuc1sw0f)
 
 ## Watch more Pneumatic videos
 

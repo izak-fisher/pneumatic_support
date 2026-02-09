@@ -2,7 +2,7 @@ _Watching time: 1 minute_
 
 Did you know that Pneumatic allows you to assign tasks to people who don't have a Pneumatic account completely free of charge? Find out how in this a-minute-and-a-half video guide.
 
-\[![Video: Adding Guests to Tasks](images/xa7d8e7yrv-thumb.jpg)\](videos/xa7d8e7yrv.mp4)
+\[![Video: Adding Guests to Tasks](images/xa7d8e7yrv-thumb.jpg)\](https://fast.wistia.net/embed/iframe/xa7d8e7yrv)
 
 ## **Watch more Pneumatic videos**
 

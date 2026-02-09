@@ -2,7 +2,7 @@ _Watching time: 3 minutes_
 
 This video demonstrates where to see the tasks assigned to you. How to choose which tasks to work on. How to open and complete individual tasks.
 
-\[![Video: Task Management in Pneumatic](images/bc8qqo7q4i-thumb.jpg)\](videos/bc8qqo7q4i.mp4)
+\[![Video: Task Management in Pneumatic](images/bc8qqo7q4i-thumb.jpg)\](https://fast.wistia.net/embed/iframe/bc8qqo7q4i)
 
 ## Watch more Pneumatic videos
 

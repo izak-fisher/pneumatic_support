@@ -4,25 +4,25 @@ A checklist is a list of items in a task description all of which must be checke
 
 One or several checklists can be added to a task description in the template.
 
-![](images/6744400-dgqg6rx9g.png)
+![](images/6744400-t2f2w80ik.png)
 
 You can first insert an empty checklist and then add items to it.
 
-![](images/6744400-7kdmbpjls.png)
+![](images/6744400-n96xiycx7.png)
 
 Alternatively, you can first write out your items as a regular list and then select and convert them into a checklist.
 
-![](images/6744400-z4b8zvxg6.png)
+![](images/6744400-mseajzquj.png)
 
 ## Completing tasks with checklists
 
 Whichever way you add your checklists, the result is the same: once the task containing the checklist(s) gets assigned, it can only be completed after all the items on the checklist(s) have been checked off.
 
-![](images/6744400-yx7bj3m1k.png)
+![](images/6744400-tsl675byn.png)
 
 If you attempt to complete the task without first checking off all the checklist items you will be told to check all the times before completing the task.
 
-![](images/6744400-yygb40etb.png)
+![](images/6744400-vsu6k3o3h.png)
 
 Checklist items can be checked off in any order.
 
@@ -40,6 +40,6 @@ Checklists come in handy in situations where you can break down a task into smal
 
 In this case, instead of organizing such subtasks as steps in a workflow, you can include them all in one step of your workflow as parallel tasks.
 
-![](images/6744400-20ayathhq.png)
+![](images/6744400-lhhjylgxd.png)
 
 As your teammates check off individual items on the checklists, Pneumatic will let you keep track of this, by showing you how many of the total checklist items have been checked.

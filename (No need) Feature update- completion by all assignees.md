@@ -1,6 +1,6 @@
 The option to require that a task be completed by all assignees is no longer available for tasks assigned to just one person
 
-![mceclip0.png](images/5249992-n3ew99mpp.png)
+![mceclip0.png](images/5249992-5w1lg7nyi.png)
 
 The goal of this new update is to reduce confusion in the user interface.
 

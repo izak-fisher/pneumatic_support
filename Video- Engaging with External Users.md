@@ -4,7 +4,7 @@ Conceived of and designed as an open system from the ground up Pneumatic enables
 
 In this video, we show you how to utilize sharable kick-off forms and invite guests to tasks to collaborate on your workflows with users from outside Pneumatic.
 
-\[![Video: Engaging with External Users](images/0imyhmk1kk-thumb.jpg)\](videos/0imyhmk1kk.mp4)
+\[![Video: Engaging with External Users](images/0imyhmk1kk-thumb.jpg)\](https://fast.wistia.net/embed/iframe/0imyhmk1kk)
 
 ## Watch more Pneumatic videos
 

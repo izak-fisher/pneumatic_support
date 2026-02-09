@@ -4,7 +4,7 @@ This feature allows you to define one or more conditions for a given task in a w
 
 You can also set up a condition to end the workflow when it executes to true.
 
-![](images/5362324-wichs3hn3.png)
+![](images/5362324-sn6apdbbt.png)
 
 For example, your lead nurturing workflow may include the step of calling a customer by phone. With conditional statements, you can design your lead nurturing workflow template so that it will only include this step in the workflow if the prospect has left a contact phone number.
 
@@ -16,7 +16,7 @@ As your team gets bigger, this can turn into a bit of a mess as you’re going t
 
 For a larger team, you might want to set your access permissions in such a way that, for example, your sales team only gets to see and edit sales-related workflow templates; your HR team only sees HR-related templates, and so on. This is accomplished by removing and adding workflow template owners.
 
-![](images/5362324-70qltg9zq.png)
+![](images/5362324-ucybsmtwh.png)
 
 Granular access control gives you:
 
@@ -31,7 +31,7 @@ Granular access control gives you:
 
 In Pneumatic, every workflow template has a kick-off form, which is the first thing you see when you run a new workflow.
 
-![](images/5362324-qcds5w7ep.png)
+![](images/5362324-qqurrbo3d.png)
 
 The default kick-off form asks the user to enter a unique name for the workflow.
 
