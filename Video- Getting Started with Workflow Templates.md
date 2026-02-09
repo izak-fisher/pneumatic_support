@@ -4,6 +4,8 @@ In Pneumatic, you define your organization's SOPs by creating templates to run m
 
 In this video, we show you how to create a fairly straightforward new hire onboarding template, which, despite its simplicity, makes use of a number of advanced features such as template variables and conditional workflow logic.
 
+\[![Video: Getting Started with Workflow Templates](images/7iktj0svzg-thumb.jpg)\](videos/7iktj0svzg.mp4)
+
 ## Watch more Pneumatic videos
 
 *   [Engaging with External Users](https://support.pneumatic.app/enVideo- Engaging with External Users-video-engaging-with-external-users) _(2 minutes)_

@@ -8,27 +8,27 @@ Using conditional workflow logic instead of having multiple templates to cover e
 
 For example, in the lead nurturing workflow, the task to call the customer to confirm their phone number can be either included in the workflow or excluded from it depending on whether a phone number for the prospect is available.
 
-![](images/5249989-yr71au4bb.png)
+![](images/5249989-nss5s3mip.png)
 
 In the screenshot above, the 'welcome-call task' of the _customer on-boarding workflow_ has two conditions that must be met for a task to get activated: the new lead must have a phone number and an email listed on file. If neither a phone number nor an email address has been provided, the task gets skipped.
 
-![](images/5249989-4fx6cdutv.gif)
+![](images/5249989-7dg501q7p.gif)
 
 ## Chaining Conditions with Logical Operators
 
 Multiple conditions can be chained using the logical operators OR and AND:
 
-![](images/5249989-cmv8fj8qx.png)
+![](images/5249989-xqhycujbp.png)
 
 If the chained conditional statement assembled in the graphical interface evaluates to true, the task can be **skipped** or **started**; alternatively, the **entire workflow can be ended**.
 
-![](images/5249989-p621st8uz.png)
+![](images/5249989-2blmyl09r.png)
 
 ## Conditional Operators for Different Types
 
 Different types of fields have different conditional operators, such as: doesn't exist, exists, contains, doesn't contain, etc., which are selected from a dropdown list.
 
-![](images/5249989-ftjku8nku.png)
+![](images/5249989-r3v2anw0s.png)
 
 *   **Small Field**: equal, not equal, contains, doesn't contains, exists, doesn't exist
     

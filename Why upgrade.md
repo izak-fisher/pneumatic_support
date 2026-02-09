@@ -16,7 +16,7 @@ So what is our Premium plan all about then, apart from more users and more workf
 
 Our Premium Plan lets you build smarter and more flexible workflows using conditional statements, set up permissions and rights to define who on your team has access to what, share kick-off forms to better engage with your customers and start workflows based on user feedback, and much more, including access to personalized help and white-glove support service that includes our team helping you set up your processes in Pneumatic.
 
-![](images/5249976-1fbf05fhu.png)
+![](images/5249976-zha3vojkg.png)
 
 So let’s take a closer look at some of the more powerful features offered in our Premium Plan.
 
@@ -26,7 +26,7 @@ This feature allows you to define one or more conditions for a given task in a w
 
 You can also set up a condition to end the workflow when it executes to true.
 
-![](images/5249976-0vlwgfx55.png)
+![](images/5249976-i80nf0l9p.png)
 
 For example, your lead nurturing workflow may include calling a customer by phone. Conditional statements allow yout to design your lead nurturing workflow template in such a way that it will only include this step in the workflow if the prospect has left a contact phone number.
 
@@ -38,7 +38,7 @@ As your team gets bigger, this can turn into a bit of a mess as you’re going t
 
 As your team gets bigger, you might want to set your access permissions in such a way that, for example, your sales team only get to see and edit sales related workflow templates, your HR team only see HR related templates. This is accomplished by changing workflow template ownership.
 
-![](images/5249976-n6169e4e8.png)
+![](images/5249976-bls9iwwo8.png)
 
 Granular access control gives you:
 
@@ -86,7 +86,7 @@ Shared kick-off forms can also be used by your own staff to launch workflows wit
 
 Every Premium subscriber gets an account manager dedicated to ensuring their company’s success with Pneumatic. Monthly Zoom reviews are where our team helps you get the most out of your Pneumatic experience.
 
-![](images/5249976-ju39n6in8.png)
+![](images/5249976-d06x2y3br.png)
 
 We can help you to:
 

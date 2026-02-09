@@ -6,42 +6,42 @@ So let's go ahead and create a new employee onboarding template in Pneumatic fro
 
 In Pneumatic, you first go to templates.
 
-![](images/5259133-ktytfktvr.png)
+![](images/5259133-ers9pbbs9.png)
 
 you then click on New Template:
 
-![](images/5259133-fdf3kgugq.png)
+![](images/5259133-eow21q63w.png)
 
 We then need to choose to create a new template from scratch:
 
-![](images/5259133-4pkdfetih.png)
+![](images/5259133-53tu4xebs.png)
 
 Let's start by creating a minimal viable template with a single task and see if it works:  
 ​
 
-![](images/5259133-0uwpmyx6p.png)
+![](images/5259133-g0vivtfj4.png)
 
 Our template has just one step; I've assigned it statically to myself. By statically, I mean that I assigned the single step to myself in the template itself. This means that every time a workflow is run from this template, the single task should always be assigned to me.
 
 Let's enable the template and run a workflow from it and see what happens:
 
-![](images/5259133-n34fku6nc.png)
+![](images/5259133-l2m48l311.png)
 
   
 This system asks us to enter a name for our new workflow, and then we can run it:
 
-![](images/5259133-uiam3rmxy.png)
+![](images/5259133-lnvk2dy2e.png)
 
 Now, if I go to My Tasks, I can see the new task's been assigned to me; I can open it, add comments and complete it by clicking on Complete:
 
-![](images/5259133-ehchact35.png)
+![](images/5259133-wu5us3pxm.png)
 
   
 There is really nothing to it.
 
 Once I've completed it, I can go to Workflows ->Completed and open up my workflow's log from there:
 
-![](images/5259133-ocn2844pa.png)
+![](images/5259133-51e8tayee.png)
 
 So we've created a simple one-step onboarding workflow template from scratch.
 

@@ -4,11 +4,11 @@ Pneumatic has an ever-expanding list of supported video-hosting services that it
 
 Video-based educational workflow sequences can help a great deal with **remote employee onboarding** or making sure that your existing team can follow a crucial workflow with precision by providing them with a clear on-screen instructions.
 
-![](images/5664639-56uugk5pv.png)
+![](images/5664639-06sqkp3fs.png)
 
 You past your video link into a task description and comment and as soon as you save it, Pneumatic checks if it's a support video hosting service and if it is it converts your link into a playable embedded video:
 
-![](images/5664639-0zon58yi7.gif)
+![](images/5664639-vd1hpwyy4.gif)
 
 The video can now be played back by clicking on the play button.
 

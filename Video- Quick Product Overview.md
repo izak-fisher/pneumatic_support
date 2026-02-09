@@ -4,6 +4,8 @@ As your company's business processes mature and your team grows beyond 10-15 peo
 
 This video is a quick overview of how workflow management works in Pneumatic:
 
+\[![Video: Pneumatic Workflow - Quick Product Overview](images/h5y4e0wxom-thumb.jpg)\](videos/h5y4e0wxom.mp4)
+
 ## Watch more Pneumatic videos
 
 *   [Engaging with External Users](https://support.pneumatic.app/enVideo- Engaging with External Users-video-engaging-with-external-users) _(2 minutes)_

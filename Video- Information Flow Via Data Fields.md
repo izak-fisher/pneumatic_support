@@ -2,6 +2,8 @@ _Watching time: 3 minutes_
 
 Watch our 3-minute video about how to take advantage of data fields in Pneumatic to pass information from one stage of your workflow to the next.
 
+\[![Video: Information Flow via Data Fields](images/9ivuc1sw0f-thumb.jpg)\](videos/9ivuc1sw0f.mp4)
+
 ## Watch more Pneumatic videos
 
 *   [Engaging with External Users](https://support.pneumatic.app/enVideo- Engaging with External Users-video-engaging-with-external-users) _(2 minutes)_

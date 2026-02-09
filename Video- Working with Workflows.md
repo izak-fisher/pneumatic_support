@@ -2,6 +2,8 @@ _Watching time: 3 minutes_
 
 Pneumatic is all about managing live workflows, watch the short video below to learn about where you can find all your in-progress and completed workflows, how you can filter them, what kind of information you can find on the workflow tiles and in the workflow logs and more...
 
+\[![Video: Working with Workflows](images/1908df5cou-thumb.jpg)\](videos/1908df5cou.mp4)
+
 ## Watch more Pneumatic videos
 
 *   [Engaging with External Users](https://support.pneumatic.app/enVideo- Engaging with External Users-video-engaging-with-external-users) _(2 minutes)_

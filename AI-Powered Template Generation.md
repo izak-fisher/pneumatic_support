@@ -4,24 +4,24 @@ With Pneumatic's cutting-edge ‘Generate With AI’ feature, you effectively ga
 
 Have you ever found yourself struggling to create a workflow template for a specific business process, unsure of which steps to include? Say goodbye to those creative challenges. Simply click on Generate with AI.
 
-![](images/7958858-v9uar13tl.png)
+![](images/7958858-13vdfapge.png)
 
 Enter the name or description of the business process you have in mind:
 
-![](images/7958858-dcrmyytwr.png)
+![](images/7958858-z4xf35w9y.png)
 
 Click Generate:
 
-![](images/7958858-uche6jqvj.png)
+![](images/7958858-xf7z757sy.png)
 
 In just a matter of seconds, our AI-powered BPM consultant will have generated a new business process template for you:
 
-![](images/7958858-za15qdjof.png)
+![](images/7958858-o2uknbbtl.png)
 
 At this stage you can go back, tweak your prompt, and regenerate the process.
 
 Alternatively, click on Use Template to create a workflow template draft that you can either use as is (by default, you'll be assigned as the sole performer for all steps) or edit and expand to further customize it to your needs:
 
-![](images/7958858-5qra87zqx.png)
+![](images/7958858-7f05z6qdy.png)
 
 Building new business processes has never been more effortless.

@@ -2,6 +2,8 @@ _Watching time: 2 minutes_
 
 Pneumatic comes equipped with powerful dashboards to let you stay on top of your workflows and tasks. Watch this quick video to get a feel for how to use Pneumatic Dashboards and be the master and commander of your tasks and workflows.
 
+\[![Video: Pneumatic Dashboard Overview](images/0ph9hqcku3-thumb.jpg)\](videos/0ph9hqcku3.mp4)
+
 ## Watch more Pneumatic videos
 
 *   [Engaging with External Users](https://support.pneumatic.app/enVideo- Engaging with External Users-video-engaging-with-external-users) _(2 minutes)_

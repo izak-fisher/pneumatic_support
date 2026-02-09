@@ -4,6 +4,8 @@ Conceived of and designed as an open system from the ground up Pneumatic enables
 
 In this video, we show you how to utilize sharable kick-off forms and invite guests to tasks to collaborate on your workflows with users from outside Pneumatic.
 
+\[![Video: Engaging with External Users](images/0imyhmk1kk-thumb.jpg)\](videos/0imyhmk1kk.mp4)
+
 ## Watch more Pneumatic videos
 
 *   [Getting Started with Workflow Templates](https://support.pneumatic.app/enVideo- Getting Started with Workflow Templates-video-getting-started-with-workflow-templates) _(4 minutes)_

@@ -8,23 +8,23 @@ So it’s only natural that Pneumatic goes out of its way to make it as easy as 
 
 The first, most obvious, place where you can go to invite new members is in the Team section of the interface:
 
-![](images/5579977-hbt2e2prd.gif)
+![](images/5579977-ypx1t3jh8.gif)
 
 Just click on +Invite Team.
 
-![](images/5579977-2y6ex46mc.png)
+![](images/5579977-qqk6m6kcs.png)
 
 ## Use Email
 
 The default way to invite a new user is by entering their email address and clicking Add.
 
-![](images/5579977-kbxkaab9d.png)
+![](images/5579977-xynzy8ugd.png)
 
 ## Use Google or Slack
 
 Alternatively, you can use your teammates’ Slack and Google accounts to invite them to Pneumatic:
 
-![](images/5579977-omtfpxmcg.png)
+![](images/5579977-80unpr3ob.png)
 
 ## Inviting Performers to a Task
 
@@ -34,11 +34,11 @@ Pneumatic gives you the option to invite new team members right when you’re ad
 
 The first item on the add performer dropdown list is Invite Team Member which opens the exact same Invite New Team Member dialogue.
 
-![](images/5579977-tf5slb8vq.gif)
+![](images/5579977-cq7gosmxx.gif)
 
 The newly invited teammate will be immediately added to the list of performers for the task. As soon as they accept the invitation and log into Pneumatic, the task will be added to their My Tasks list and they’ll be sent a notification that a new task’s been assigned to them.
 
-![](images/5579977-cu5gdaf76.png)
+![](images/5579977-bpmycvow6.png)
 
 The beauty of workflow management is that you don’t have to do everything yourself, instead, the name of the game is delegate, delegate, delegate.
 
